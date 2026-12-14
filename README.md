@@ -23,15 +23,13 @@ Revenue analysis on olist e-commerce dataset (PostgreSQL + Power BI + python)
 
 **Question:** What drove the revenue growth between 2017 and 2018?
 
-**Key Findings:** (Jan-Aug, 2018 vs 2017):
+**Key Findings of Top 5:** (Jan-Aug, 2018 vs 2017):
 
-- Revenue grew from 2,993.5K to 7,218.3K
-- Volume effect: +4,194.1K (main driver, more units sold)
-- Mix effect: +482.2K
-- New category-months: +235.1K
-- Lost category-months: -9.8K
-- Price effect: -676.9K (average prices went down)
-- Top categories by revenue growth: Health_Beauty (+512K), Watches_Gifts (+487K), Bed_Bath_Table (+278K)
+- Health_Beauty: Revenue increased by 512K (210%) from previous year. Sales volume (+374K) was the primary driver to positive revenue. Favourable mix effect (+168k) increased the revenue as the product mix increased by 2.38 pp. However, price effect(-30K) partially offset this gain.
+- Watches_Gifts: Revenue increased by 487K (242%). The key driver was the positive mix effect (+600K) as the product mix improved by 2.65 pp. Volume effect (+288K) also contributed positively, while the price effect (-401K) partially offset the overall revenue.
+- Bed_Bath_Table: Revenue increased by 278K (109%). Sales volume (+300K) was the main driver. Negative price effect (-18k) and unfavourable mix effect (-4k) partially reduced the revenue growth as product mix decreased by 0.62 pp.
+- Sports Leisure: Revenue increased by 300k (139%) from previous year. The primary driver was sales volume (+317k). Positive price effect (+10k) also contributed to the revenue gain. However, negative mix effect (-27k) reduced the revenue gain as the product mix declined by 0.59 pp.
+- Computer Accessories: Revenue Increased by 282k (131%). Volume effect (+270k) was the main driver, supported by. the favourable mix effect (+123k)  as unit share rose by 1.01 pp. The negative price effect (-111k) partially offset the gain.
 
 **Methodology:**
 
