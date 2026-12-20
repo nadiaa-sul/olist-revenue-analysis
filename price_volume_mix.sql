@@ -30,7 +30,6 @@ create or replace view price_volume_mix as WITH yearly_data AS (SELECT EXTRACT (
 				total_qty  AS (SELECT o_month,sum(qty) AS monthly_qty,
 						sum(prev_qty) AS prev_monthly_qty
 						FROM joined
-						where qty is not null and prev_qty is not null
 						GROUP BY o_month), 
 						
 						joined_2 as(select j.*, (j.prev_qty::NUMERIC/nullif(tq.prev_monthly_qty,0))* monthly_qty AS expected_qty  from joined j 
