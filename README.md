@@ -51,11 +51,13 @@ New and lost are counted per category and month
 
 **Files:**
 - [`price_volume_mix.sql`](price_volume_mix.sql): the full PostgreSQL query
+- ![PVM charts](price_volume_mix.mp4): the full analysis selecting category from slicer
 - [`price_volume_mix_analysis.png`](price_volume_mix_analysis.png): price-volume-mix analysis charts in Power BI
-- [`category-watches_gifts.png`](watches_gifts.png): this is the example of full analysis of the category-watches_gifts
 
+
+![see the video of full analysis selecting category from slicer](price_volume_mix.mp4)
 ![PVM charts](price_volume_mix_analysis.png)
-![category-watches_gifts](watches_gifts.png)
+
 
 **Tools**
 
