@@ -74,9 +74,9 @@ New and lost are counted per category and month
 **Overall Findings:** Since the average revenue per unit of health_beauty (130.50) was higher than bed_bath_table (93.47), health_beauty was top revenue generator and bed_bath_table was the top quantity sold category.
 
 **Files**
-- [`Top 5 categories`](Top_5_categories.sql): full postgresql query
+- [`Top 5 categories and Monthly_revenue`](Top_5_categories&monthly_revenue.sql): full postgresql query. For monthly revenue trend and revenue growth charts, I used powerbi Dax
+- [`charts`](overview_page.PNG): The overview Page in powerbi
  
-
 **Tools**
 
 Python (only for data cleaning), PostgreSQL, Power BI
