@@ -1,7 +1,7 @@
 # Olist-Revenue-Analysis
 Revenue analysis on olist e-commerce dataset (PostgreSQL + Power BI + python)
 ## Pareto analysis (80/20)
-**Question:** Which product categories bring 80% of total revenue?
+**Question:** **Which product categories bring 80% of total revenue?**
 
 **Key Findings:** 17 out of 74 Categories Bring ~80 % of total revenue.
 
@@ -21,7 +21,7 @@ Revenue analysis on olist e-commerce dataset (PostgreSQL + Power BI + python)
 
 ## Price-Volume-Mix (PVM) analysis
 
-**Question:** What drove the revenue growth between 2017 and 2018?
+**Question:** **What drove the revenue growth between 2017 and 2018?**
 
 **Key Findings of Top 5:** (Jan-Aug, 2018 vs 2017):
 
@@ -58,6 +58,24 @@ New and lost are counted per category and month
 ![see the video of full analysis selecting category from slicer](price_volume_mix.mp4)
 ![PVM charts](price_volume_mix_analysis.png)
 
+**Question**:**What are the top 5 categories in terms of revenue?**
+
+**Key Findings of Top 5:**
+- Top 5 categories are-health_beauty, watches_gifs, bed_beath_table, sports_leisure and computer_accessories
+- For overall 2 years, Health_Beauty generated largest revenue (1.23M)
+- Watches_Gifts became the second largest one (1.16m), while computer_accessories (0.89m) was 5th among top 5
+ 
+**Question**:**What are the top 5 categories in terms of quantity sold?**
+**Key Findings of Top 5:**
+- Top 5 categories are- bed_bath_table, health_beauty, sports_leisure, furniture_decor, computer_accessories
+- Bed_bath_table sold highest quantity (10.9k)  where health_beauty was 2nd position (9.4k) among all Categories.
+- 5th category sold 7.6k quantities.
+  
+**Overall Findings:** Since the average revenue per unit of health_beauty (130.50) was higher than bed_bath_table (93.47), health_beauty was top revenue generator and bed_bath_table was the top quantity sold category.
+
+**Files**
+- [`Top 5 categories`](Top_5_categories.sql): full postgresql query
+ 
 
 **Tools**
 
